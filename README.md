@@ -105,7 +105,7 @@ Download your chosen image from the [Halos releases page](https://github.com/hal
 
 ### 2. Flash to SD Card or SSD
 
-For HALPI2, follow the [Documentation flashing instructions](https://docs.hatlabs.fi/halpi2/user-guide/software.html#flashing-an-operating-system-image-to-ssd) to flash to an SSD.
+For HALPI2, follow the [Documentation flashing instructions](https://docs.hatlabs.fi/halpi2/user-guide/software#flashing-an-operating-system-image-to-ssd) to flash to an SSD.
 
 For generic Raspberry Pi, follow these steps:
 
